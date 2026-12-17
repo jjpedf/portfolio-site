@@ -1,11 +1,13 @@
 {
-  "name": "portfolio-v2",
-  "version": "0.1.0",
+  "name": "jx2-tech-site",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "sync:shots": "node scripts/sync-work-assets.mjs"
   },
   "dependencies": {
     "framer-motion": "^12.36.0",
@@ -19,6 +21,7 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "sharp": "^0.34.0",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
