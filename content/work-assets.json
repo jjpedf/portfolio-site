@@ -1,0 +1,659 @@
+{
+  "payment-release-tower": {
+    "cover": {
+      "src": "/shots/payment-release-tower/cover.webp",
+      "width": 960,
+      "height": 600
+    },
+    "images": [
+      {
+        "src": "/shots/payment-release-tower/01.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "01-order-release-visao-geral.png"
+      },
+      {
+        "src": "/shots/payment-release-tower/02.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "00-antes-planilha-aba1.png"
+      },
+      {
+        "src": "/shots/payment-release-tower/03.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "24-lote-auto-preenchido-ate-o-orcamento.png"
+      },
+      {
+        "src": "/shots/payment-release-tower/04.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "16-caso2-detalhe-dois-prepagamentos.png"
+      },
+      {
+        "src": "/shots/payment-release-tower/05.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "29-caixa-por-localidade.png"
+      },
+      {
+        "src": "/shots/payment-release-tower/06.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "34-alertas-pagamento-em-dobro-e-pos-orfas.png"
+      }
+    ]
+  },
+  "sale-inventory-availability": {
+    "cover": {
+      "src": "/shots/sale-inventory-availability/cover.webp",
+      "width": 960,
+      "height": 600
+    },
+    "images": [
+      {
+        "src": "/shots/sale-inventory-availability/01.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "01-visao-geral.png"
+      },
+      {
+        "src": "/shots/sale-inventory-availability/02.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "13-linha-exemplo-40hc-hou.png"
+      },
+      {
+        "src": "/shots/sale-inventory-availability/03.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "14-drawer-on-hand-unidades.png"
+      },
+      {
+        "src": "/shots/sale-inventory-availability/04.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "18-drawer-committed-demanda.png"
+      },
+      {
+        "src": "/shots/sale-inventory-availability/05.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "23-drawer-inbound-reposicao.png"
+      },
+      {
+        "src": "/shots/sale-inventory-availability/06.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "32-busca-global-abre-o-drawer.png"
+      }
+    ]
+  },
+  "rental-inventory-availability": {
+    "cover": {
+      "src": "/shots/rental-inventory-availability/cover.webp",
+      "width": 960,
+      "height": 600
+    },
+    "images": [
+      {
+        "src": "/shots/rental-inventory-availability/01.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "01-visao-geral.png"
+      },
+      {
+        "src": "/shots/rental-inventory-availability/02.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "10-linha-exemplo-40hc-phx-e-in-field.png"
+      },
+      {
+        "src": "/shots/rental-inventory-availability/03.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "11-drawer-on-hand-unidades.png"
+      },
+      {
+        "src": "/shots/rental-inventory-availability/04.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "21-drawer-pickups-somente-atrasados.png"
+      },
+      {
+        "src": "/shots/rental-inventory-availability/05.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "23-drawer-alugados-por-cliente.png"
+      }
+    ]
+  },
+  "rental-control-tower": {
+    "cover": {
+      "src": "/shots/rental-control-tower/cover.webp",
+      "width": 960,
+      "height": 600
+    },
+    "images": [
+      {
+        "src": "/shots/rental-control-tower/01.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "01-visao-geral.png"
+      },
+      {
+        "src": "/shots/rental-control-tower/02.webp",
+        "width": 1022,
+        "height": 525,
+        "source": "10-capacidade-regional-e-estresse-por-deposito.png"
+      },
+      {
+        "src": "/shots/rental-control-tower/03.webp",
+        "width": 511,
+        "height": 334,
+        "source": "11-aging-de-capital-parado-no-patio.png"
+      },
+      {
+        "src": "/shots/rental-control-tower/04.webp",
+        "width": 1022,
+        "height": 334,
+        "source": "12-fila-de-prioridades-operacionais.png"
+      },
+      {
+        "src": "/shots/rental-control-tower/05.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "14-ledger-aba-depositos-em-deficit.png"
+      },
+      {
+        "src": "/shots/rental-control-tower/06.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "21-drawer-deficit-pedidos-esperando.png"
+      }
+    ]
+  },
+  "data-lakehouse": {
+    "cover": {
+      "src": "/shots/data-lakehouse/cover.webp",
+      "width": 960,
+      "height": 600
+    },
+    "images": [
+      {
+        "src": "/shots/data-lakehouse/01.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "01-architecture.png"
+      },
+      {
+        "src": "/shots/data-lakehouse/02.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "02-pipeline-runs.png"
+      },
+      {
+        "src": "/shots/data-lakehouse/03.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "03-data-quality.png"
+      },
+      {
+        "src": "/shots/data-lakehouse/04.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "04-models-lineage.png"
+      },
+      {
+        "src": "/shots/data-lakehouse/05.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "05-run-step-by-step.png"
+      },
+      {
+        "src": "/shots/data-lakehouse/06.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "06-filter-domain.png"
+      }
+    ]
+  },
+  "supply-chain-monthly-review": {
+    "cover": {
+      "src": "/shots/supply-chain-monthly-review/cover.webp",
+      "width": 960,
+      "height": 600
+    },
+    "images": [
+      {
+        "src": "/shots/supply-chain-monthly-review/01.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "01-procurement-operations.png"
+      },
+      {
+        "src": "/shots/supply-chain-monthly-review/02.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "02-procurement-strategy.png"
+      },
+      {
+        "src": "/shots/supply-chain-monthly-review/03.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "03-dispatch.png"
+      },
+      {
+        "src": "/shots/supply-chain-monthly-review/04.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "04-pickups.png"
+      },
+      {
+        "src": "/shots/supply-chain-monthly-review/05.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "05-stock-transfers.png"
+      },
+      {
+        "src": "/shots/supply-chain-monthly-review/06.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "06-purchase-order-timeline.png"
+      }
+    ]
+  },
+  "sales-commission": {
+    "cover": {
+      "src": "/shots/sales-commission/cover.webp",
+      "width": 960,
+      "height": 600
+    },
+    "images": [
+      {
+        "src": "/shots/sales-commission/01.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "01-commission-payments.png"
+      },
+      {
+        "src": "/shots/sales-commission/02.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "02-monthly-statement.png"
+      },
+      {
+        "src": "/shots/sales-commission/03.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "03-order-detail.png"
+      },
+      {
+        "src": "/shots/sales-commission/04.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "04-overdue-invoices.png"
+      },
+      {
+        "src": "/shots/sales-commission/05.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "05-statement-step-by-step.png"
+      },
+      {
+        "src": "/shots/sales-commission/06.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "06-filter-salesperson.png"
+      }
+    ]
+  },
+  "import-kpis": {
+    "cover": {
+      "src": "/shots/import-kpis/cover.webp",
+      "width": 960,
+      "height": 600
+    },
+    "images": [
+      {
+        "src": "/shots/import-kpis/01.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "01-overview.png"
+      },
+      {
+        "src": "/shots/import-kpis/02.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "02-costs.png"
+      },
+      {
+        "src": "/shots/import-kpis/03.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "03-lead-time.png"
+      },
+      {
+        "src": "/shots/import-kpis/04.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "04-targets.png"
+      },
+      {
+        "src": "/shots/import-kpis/05.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "05-customs-storage.png"
+      },
+      {
+        "src": "/shots/import-kpis/06.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "06-filter-by-supplier.png"
+      }
+    ]
+  },
+  "import-follow-up": {
+    "cover": {
+      "src": "/shots/import-follow-up/cover.webp",
+      "width": 960,
+      "height": 600
+    },
+    "images": [
+      {
+        "src": "/shots/import-follow-up/01.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "01-control-panel.png"
+      },
+      {
+        "src": "/shots/import-follow-up/02.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "02-tracking.png"
+      },
+      {
+        "src": "/shots/import-follow-up/03.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "03-stage-times.png"
+      },
+      {
+        "src": "/shots/import-follow-up/04.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "04-warehouse-receipts.png"
+      },
+      {
+        "src": "/shots/import-follow-up/05.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "05-data-quality.png"
+      },
+      {
+        "src": "/shots/import-follow-up/06.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "06-order-checkpoint-drawer.png"
+      }
+    ]
+  },
+  "export-kpis-lead-time": {
+    "cover": {
+      "src": "/shots/export-kpis-lead-time/cover.webp",
+      "width": 960,
+      "height": 600
+    },
+    "images": [
+      {
+        "src": "/shots/export-kpis-lead-time/01.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "01-overview.png"
+      },
+      {
+        "src": "/shots/export-kpis-lead-time/02.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "02-lead-time.png"
+      },
+      {
+        "src": "/shots/export-kpis-lead-time/03.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "03-tracking.png"
+      },
+      {
+        "src": "/shots/export-kpis-lead-time/04.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "04-before-vs-after.png"
+      },
+      {
+        "src": "/shots/export-kpis-lead-time/05.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "05-export-order-drawer.png"
+      },
+      {
+        "src": "/shots/export-kpis-lead-time/06.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "06-filter-factory-returns.png"
+      }
+    ]
+  },
+  "service-level-otif": {
+    "cover": {
+      "src": "/shots/service-level-otif/cover.webp",
+      "width": 960,
+      "height": 600
+    },
+    "images": [
+      {
+        "src": "/shots/service-level-otif/01.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "01-otif.png"
+      },
+      {
+        "src": "/shots/service-level-otif/02.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "02-order-cycle-time.png"
+      },
+      {
+        "src": "/shots/service-level-otif/03.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "03-stockouts.png"
+      },
+      {
+        "src": "/shots/service-level-otif/04.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "04-order-detail.png"
+      },
+      {
+        "src": "/shots/service-level-otif/05.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "05-order-detail-drawer.png"
+      },
+      {
+        "src": "/shots/service-level-otif/06.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "06-filter-business-unit.png"
+      }
+    ]
+  },
+  "sop-inventory": {
+    "cover": {
+      "src": "/shots/sop-inventory/cover.webp",
+      "width": 960,
+      "height": 600
+    },
+    "images": [
+      {
+        "src": "/shots/sop-inventory/01.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "01-s-op.png"
+      },
+      {
+        "src": "/shots/sop-inventory/02.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "02-demand.png"
+      },
+      {
+        "src": "/shots/sop-inventory/03.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "03-replenishment.png"
+      },
+      {
+        "src": "/shots/sop-inventory/04.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "04-inventory.png"
+      },
+      {
+        "src": "/shots/sop-inventory/05.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "05-inventory-health.png"
+      },
+      {
+        "src": "/shots/sop-inventory/06.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "06-projection.png"
+      }
+    ]
+  },
+  "acquisition-cost": {
+    "cover": {
+      "src": "/shots/acquisition-cost/cover.webp",
+      "width": 960,
+      "height": 600
+    },
+    "images": [
+      {
+        "src": "/shots/acquisition-cost/01.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "01-acquisition-cost.png"
+      },
+      {
+        "src": "/shots/acquisition-cost/02.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "02-goods-cost.png"
+      },
+      {
+        "src": "/shots/acquisition-cost/03.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "03-inbound-cost.png"
+      },
+      {
+        "src": "/shots/acquisition-cost/04.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "04-inventory-cost.png"
+      },
+      {
+        "src": "/shots/acquisition-cost/05.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "05-invoice-detail.png"
+      },
+      {
+        "src": "/shots/acquisition-cost/06.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "06-invoice-line-drawer.png"
+      }
+    ]
+  },
+  "order-backlog-revenue-forecast": {
+    "cover": {
+      "src": "/shots/order-backlog-revenue-forecast/cover.webp",
+      "width": 960,
+      "height": 600
+    },
+    "images": [
+      {
+        "src": "/shots/order-backlog-revenue-forecast/01.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "01-backlog.png"
+      },
+      {
+        "src": "/shots/order-backlog-revenue-forecast/02.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "02-open-orders.png"
+      },
+      {
+        "src": "/shots/order-backlog-revenue-forecast/03.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "03-aging.png"
+      },
+      {
+        "src": "/shots/order-backlog-revenue-forecast/04.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "04-action-plan.png"
+      },
+      {
+        "src": "/shots/order-backlog-revenue-forecast/05.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "05-open-order-drawer.png"
+      }
+    ]
+  },
+  "available-stock-proposals": {
+    "cover": {
+      "src": "/shots/available-stock-proposals/cover.webp",
+      "width": 960,
+      "height": 600
+    },
+    "images": [
+      {
+        "src": "/shots/available-stock-proposals/01.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "01-available-stock.png"
+      },
+      {
+        "src": "/shots/available-stock-proposals/02.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "02-proposals.png"
+      },
+      {
+        "src": "/shots/available-stock-proposals/03.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "03-stock-policy.png"
+      },
+      {
+        "src": "/shots/available-stock-proposals/04.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "04-product-drawer.png"
+      },
+      {
+        "src": "/shots/available-stock-proposals/05.webp",
+        "width": 1600,
+        "height": 1000,
+        "source": "05-filter-specialty.png"
+      }
+    ]
+  }
+}
