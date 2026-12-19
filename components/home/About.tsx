@@ -5,11 +5,11 @@ import type { Dictionary } from '@/lib/i18n'
 
 export default function About({ t }: { t: Dictionary['about'] }) {
   return (
-    <section id="about" className="border-t border-line bg-panel">
-      <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:py-28">
+    <section id="about" className="bg-panel pt-16">
+      <div className="mx-auto max-w-7xl px-5 py-14 sm:px-8 lg:py-20">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-7">
-            <SectionHeading label={t.label} title={t.title} />
+            <SectionHeading as="h1" label={t.label} title={t.title} />
             <div className="mt-8 space-y-5 text-base leading-relaxed text-ink/85 sm:text-[1.05rem]">
               {t.paragraphs.map((p, i) => (
                 <Reveal as="p" key={i} delay={i * 60}>

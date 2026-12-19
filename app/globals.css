@@ -203,3 +203,18 @@ html.reveal-all [data-reveal] .grow-y {
     transition: none;
   }
 }
+
+/* ── Opening scene ───────────────────────────────────────────────────────
+   The stage waits (hidden) until the script has picked the phone or desktop
+   canvas. Without JavaScript nothing waits and every headline line is lit. */
+html.js .intro-stage {
+  opacity: 0;
+  transition: opacity 0.5s var(--ease-out-soft);
+}
+html.js .intro-stage[data-ready='true'],
+html.reveal-all .intro-stage {
+  opacity: 1;
+}
+html:not(.js) .intro-line {
+  color: #fff;
+}

@@ -9,7 +9,7 @@ import Logo from '@/components/brand/Logo'
 import { href, switchLocalePath, type Locale } from '@/lib/i18n/config'
 import type { Dictionary } from '@/lib/i18n'
 
-const SECTIONS = ['services', 'decisions', 'engine', 'offers', 'about', 'contact'] as const
+const SECTIONS = ['services', 'decisions', 'offers', 'about', 'contact'] as const
 /** Sections listed in the desktop bar (the rest stay reachable by scrolling and in the mobile menu). */
 type SectionId = (typeof SECTIONS)[number]
 const BAR: SectionId[] = ['services', 'decisions', 'offers', 'about']

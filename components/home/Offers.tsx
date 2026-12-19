@@ -1,7 +1,6 @@
 import type { CSSProperties } from 'react'
 import { Check } from 'lucide-react'
 import Reveal from '@/components/motion/Reveal'
-import SectionHeading from '@/components/ui/SectionHeading'
 import type { Dictionary } from '@/lib/i18n'
 
 type T = Dictionary['offers']
@@ -108,9 +107,8 @@ function Timeline({ t }: { t: T }) {
 
 export default function Offers({ t }: { t: T }) {
   return (
-    <section id="offers" className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:py-28">
-      <SectionHeading label={t.label} title={t.title} sub={t.sub} />
-      <div className="mt-12">
+    <section id="offers" className="mx-auto max-w-7xl px-5 py-14 sm:px-8 lg:py-20">
+      <div>
         <Timeline t={t} />
       </div>
       <div className="mt-6 grid gap-6 lg:grid-cols-3">

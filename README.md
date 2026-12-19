@@ -1,7 +1,9 @@
 # JX2 Tech site
 
 Marketing site for JX2 Tech: data and analytics for NetSuite companies that move physical goods.
-English at `/`, Portuguese at `/pt`. Fully static (40 prerendered pages), no backend.
+English at `/`, Portuguese at `/pt`. Fully static (44 prerendered pages), no backend.
+
+The home page is deliberately short: an opening scene and five compact blocks. Depth lives one click away on `/work`, `/offers` and `/about`.
 
 ## Stack
 
@@ -35,8 +37,8 @@ The contact section builds a message from three questions and hands it to e-mail
 
 ```
 app/
-  (en)/            English routes: /, /work, /work/[slug]
-  pt/              Portuguese routes: /pt, /pt/work, /pt/work/[slug]
+  (en)/            English routes: /, /work, /work/[slug], /offers, /about
+  pt/              The same routes under /pt
   opengraph-image/ Social card (1200x630), generated at build time
   globals.css      Colors, type, reveal and motion utilities
 content/
@@ -49,7 +51,8 @@ lib/
 components/
   layout/   Header, footer, page shell
   brand/    Logo (provisional mark)
-  home/     Hero, pillars, interactive demos, pipeline, offers, about, contact
+  home/     Opening scene, compact home blocks, and the full offers, pipeline and about sections
+  pages/    /offers and /about
   work/     Gallery, case page, lightbox, video embed
   motion/   Reveal on scroll, count up
 public/shots/<project>/  WebP screenshots, 01.webp is the main one
@@ -57,6 +60,8 @@ scripts/sync-work-assets.mjs
 ```
 
 ## Common changes
+
+**Opening scene.** `components/home/IntroScene.tsx` moves the same 60 blocks through three layouts (yard, spreadsheet, live screen). Positions live in the `SPEC` object at the top of the file, one set for desktop and one for phones. The three headline lines and the labels are in `intro` in the dictionaries.
 
 **Headline, offers, about, any text.** Edit `lib/i18n/en.ts` and `lib/i18n/pt.ts`. Both files have the same shape, and TypeScript fails the build if one is missing a key.
 
@@ -84,6 +89,7 @@ Only the files listed in `MAP` inside the script are converted and published, so
 
 - Content is visible without JavaScript. Reveal-on-scroll only hides elements after the script has loaded, and a failsafe shows everything if it does not start.
 - All animation respects `prefers-reduced-motion`.
+- The opening scene plays once and then waits. With reduced motion it starts on the final state.
 - The interactive demos (payment batch, stock position, late orders, pipeline run) are keyboard reachable and run on sample data.
 
 ## Deploy
